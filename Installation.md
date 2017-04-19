@@ -36,3 +36,20 @@ sudo rabbitmqctl add_vhost /postal
 sudo rabbitmqctl add_user postal XXX
 sudo rabbitmqctl set_permissions -p /postal postal ".*" ".*" ".*"
 ```
+
+## Preparing your operating system
+
+Postal should be executed as its own user on your server. Run the following commands to create a new user with a home directory in `/opt/postal`. 
+
+```
+sudo useradd -r -m -d /opt/postal -s /bin/bash postal
+```
+
+## Installing Prerequisites
+
+To run Postal, you'll need to have `bundler` and `procodile` installed on your system. Install them both:
+
+```
+gem install bundler
+gem install procodile
+```
