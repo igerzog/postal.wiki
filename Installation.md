@@ -1,4 +1,4 @@
-Postal is a semi-complex beast but getting it up and running shouldn't take too long. 
+Postal is a semi-complex beast but getting it up and running shouldn't take too long. You should set aside 30 minutes to get things up and running fully.
 
 ## Planning & Prerequisites 
 
@@ -8,7 +8,7 @@ The following prerequisites are required to run Postal. We recommend running Pos
 * MySQL or MariaDB database server
 * RabbitMQ server
 
-You will need a minimum two static IP addresses to configure the system. IPv6 is optional but highly recommended where possible.
+You will need a minimum two static IP addresses to configure the system. IPv6 is optional but highly recommended where possible. You will also need access to control the DNS for the domain that you wish to install AppMail on.
 
 ## Preparing the database
 
