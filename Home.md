@@ -1,1 +1,1 @@
-Welcome to the postal wiki!
+![Screenshots](https://share.adam.ac/17/k4lA5OuPlU.png)
