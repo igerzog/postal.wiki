@@ -53,3 +53,84 @@ To run Postal, you'll need to have `bundler` and `procodile` installed on your s
 gem install bundler
 gem install procodile
 ```
+
+## Cloning the repository
+
+Now, we're ready to get the repository cloned onto your server. Run the clone command as your `postal` user and clone into the `/opt/postal/app` directory.
+
+```
+sudo -u postal git clone https://github.com/atech/postal /opt/postal/app
+```
+
+The `master` branch (which is cloned by default) will contain the most stable version of the software. If you wish to work with a less stable branch, use the `devel` branch.
+
+## Setting up configuration files
+
+Before you can do anything, you'll need to generate the default configuration. By default, configuration is kept outside of the repository file structure and is stored in `/opt/postal/config`. Make sure this directory exists:
+
+```
+sudo -u postal mkdir /opt/postal/config
+```
+
+Once it exists, you can run the configuration generation script
+
+```
+sudo -u postal ruby /opt/postal/app/script/generate_initial_config.rb
+```
+
+This will create a number of files for your configuration, including various private keys & certificates as well as a default `postal.yml` configuration file.
+
+## Configuring
+
+Open up your new `postal.yml` configuration file from `/opt/postal/config`. Follow the list below to ensure you add all the appropriate information.
+
+* `web.host` - enter the web hostname that users should access in order to access the AppMail management interface & API.
+
+* `web.protocol` - enter the protocol that users should use. We highly recommend HTTPS. instructions are provided about how to set up nginx as a frontend proxy.
+
+* You can leave things like `web_server` and `fast_server` as normal. These configure the ports that these services list one. 
+
+* The logging section defines how logging works. The defaults are fine for now.
+
+* `main_db` should be populated with the credentials and database name for your main database that you created earlier.
+
+* `message_db` should be populated with the credentials and prefix as configured above.
+
+* `rabbitmq` should be populated with the connection details for your RabbitMQ server
+
+* `smtp_server` can be left as it is.
+
+* `dns` should be populated as appropriate based on [these instructions](/atech/postal/wiki/Domains-&-DNS-Configuration).
+
+* The `smtp` section is an odd one. Postal needs to be able to send messages itself. For now, you can leave this as it is configured but no internal messages will be sent. Once you have your Postal installation up and running you can come back to this and add details so it can send messages through itself.
+
+* `espect` defines the servers that should be used for checking messages for spam & viruses. Further information about this can be found here.
+
+* `rails` - defines the environment and secret key used by the Rails application. The key was generated automatically for you so is unique to your installation.
+
+## Populate the database
+
+You should now be good to populate your database schema.
+
+```
+cd /opt/postal/app
+sudo -u postal bundle exec rake db:schema:load db:seed
+```
+
+This should show you the database tables being created. 
+
+## Starting the application
+
+To start the application, just run the following command. We recommend running this with the `-f` flag to begin so if any errors occur you can easily see what they are.
+
+```
+sudo -u postal LOG_TO_STDOUT=1 procodile start -f
+```
+
+You can now attempt to access to the application on port 5000. The default username & password is **admin@example.com** and the password is **llamafarm**.
+
+## Configuring Nginx
+
+Coming soon.
+
+## Further testing
