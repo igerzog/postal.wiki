@@ -7,6 +7,8 @@ For this documentation we will assume you have allocated some IP addresses:
 * `2a00:1234:abcd:1::3` - IPv6 address for management, SMTP and other traffic 
 * `2a00:1234:abcd:1::4` - IPv6 address for the "fast" web server (used for tracking)
 
+We will assume that you want to set up everything on the `mail.yourdomain.com` domain.
+
 ----
 
 * **A Records** - you'll need these records for accessing the API, management interface & SMTP server.
