@@ -171,4 +171,4 @@ By default, the system is not configured to use any IP pools that are configured
 
 ## Configuring Postal SMTP
 
-The Postal system itself needs to be able to send e-mails. This is something that needs to be configured in your `postal.yml` configuration file. You can send these messages using Postal itself. Just create a new mail server and use its credentials in your config file.
+The Postal system itself needs to be able to send e-mails. This is something that needs to be configured in your `postal.yml` configuration file. You can send these messages using Postal itself. Just create a new mail server and use its credentials in your config file. Postal sends emails when servers are approaching limits, new users are invited, password resets and more.
