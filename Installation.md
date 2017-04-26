@@ -7,6 +7,7 @@ The following prerequisites are required to run Postal. We recommend running Pos
 * Ruby 2.3 or higher
 * MySQL or MariaDB database server
 * RabbitMQ server
+* Node.js (for javascript compilation)
 
 You will need a minimum two static IP addresses to configure the system. IPv6 is optional but highly recommended where possible. You will also need access to control the DNS for the domain that you wish to install AppMail on.
 
@@ -113,6 +114,12 @@ Open up your new `postal.yml` configuration file from `/opt/postal/config`. Foll
 ```
 cd /opt/postal/app
 sudo -u postal bundle install --deployment
+```
+
+## Compiling assets
+
+```
+sudo -u posta bundle exec rake assets:precompile
 ```
 
 ## Populate the database
