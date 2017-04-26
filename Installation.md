@@ -119,7 +119,7 @@ sudo -u postal bundle install --deployment
 ## Compiling assets
 
 ```
-sudo -u posta bundle exec rake assets:precompile
+sudo -u postal bundle exec rake assets:precompile
 ```
 
 ## Populate the database
