@@ -153,6 +153,14 @@ sudo nano -w /etc/nginx/sites-available/default
 sudo /etc/init.d/nginx restart
 ```
 
+## Setting up other services
+
+There are two services within Postal that need to be available on privileged ports. The easiest way to achieve this is by using a redirect in iptables.
+
+You need to make sure that port 25 is forwarded to 2525 (for SMTP) and ports 80 and 443 are forwarded to 5010 and 5011 respectively (for the "fast" server).
+
+Full information about this is on the [processes page](https://github.com/atech/postal/wiki/Processes).
+
 ## Accessing the web interface
 
 You can now navigate to your domain and you should see the Postal web interface asking for a login. You can login using the default credentials (admin@example.com / password). You should change these from the **My Settings** page in the top right of the page.
