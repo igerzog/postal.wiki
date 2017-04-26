@@ -153,5 +153,14 @@ sudo nano -w /etc/nginx/sites-available/default
 sudo /etc/init.d/nginx restart
 ```
 
-## Starting
+## Accessing the web interface
 
+You can now navigate to your domain and you should see the Postal web interface asking for a login. You can login using the default credentials (admin@example.com / password). You should change these from the **My Settings** page in the top right of the page.
+
+You can start by creating your own organization & mail server and exploring the system.
+
+By default, the system is not configured to use any IP pools that are configured. Messages will be sent from the main IP on the server. Configuring multiple IP pools will be covered in other documentation.
+
+## Configuring Postal SMTP
+
+The Postal system itself needs to be able to send e-mails. This is something that needs to be configured in your `postal.yml` configuration file. You can send these messages using Postal itself. Just create a new mail server and use its credentials in your config file.
