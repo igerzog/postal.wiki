@@ -54,8 +54,8 @@ sudo useradd -r -m -d /opt/postal -s /bin/bash postal
 To run Postal, you'll need to have `bundler` and `procodile` installed on your system. Install them both:
 
 ```
-gem install bundler
-gem install procodile
+sudo gem install bundler
+sudo gem install procodile
 ```
 
 ## Cloning the repository
