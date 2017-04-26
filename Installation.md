@@ -11,6 +11,8 @@ The following prerequisites are required to run Postal. We recommend running Pos
 
 You will need a minimum two static IP addresses to configure the system. IPv6 is optional but highly recommended where possible. You will also need access to control the DNS for the domain that you wish to install Postal on.
 
+There is also [documentation for installing the core prerequisites](https://github.com/atech/postal/wiki/Prerequisites).
+
 ## Preparing the database
 
 Postal has a single main MySQL database that contains all configuration and each mail server you create will have its own database that stores its messages and other mail-server specific content. No configuration is stored in the mail server databases.
