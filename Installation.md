@@ -130,4 +130,17 @@ If everything looks OK, you can just CTRL+C this and continue. If there are any 
 
 ## Configuring Nginx
 
-## Further testing
+The Postal management interface and API should sit behind nginx. Install it and configure it as appropriate. 
+
+```
+sudo apt install nginx
+```
+
+Once installed, you can change the default site configuration to match something suitable. 
+
+```
+sudo cp /opt/postal/app/resource/nginx.cfg /etc/nginx/sites-available/default
+# Make the appropriate changes for your domain and SSL certificate and then restart
+sudo nano -w /etc/nginx/sites-available/default
+sudo /etc/init.d/nginx restart
+```
