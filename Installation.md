@@ -11,7 +11,7 @@ The following prerequisites are required to run Postal. We recommend running Pos
 
 You will need a minimum two static IP addresses to configure the system. IPv6 is optional but highly recommended where possible. You will also need access to control the DNS for the domain that you wish to install Postal on.
 
-There is also [documentation for installing the core prerequisites](https://github.com/atech/postal/wiki/Prerequisites).
+There is [documentation for installing the core prerequisites](https://github.com/atech/postal/wiki/Prerequisites) if needed.
 
 ## Preparing the database
 
