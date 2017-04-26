@@ -18,6 +18,8 @@ sudo apt update
 sudo apt install mariadb-server libmysqlclient-dev
 ```
 
+Some additional configuration may be required to optimise your MySQL server. This is outside the scope of this documentation.
+
 ## Install RabbitMQ
 
 ```
