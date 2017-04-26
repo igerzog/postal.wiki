@@ -56,3 +56,21 @@ We will assume that you want to set up everything on the `mail.yourdomain.com` d
   track.mail.yourdomain.com.    IN    A     192.168.0.4
   track.mail.yourdomain.com.    IN    AAAA  2a00:1234:abcd:1::4
   ```
+
+----
+
+In your `postal.yml` you should have something like that looks like this:
+
+```yaml
+dns:
+  mx_records:
+    - mail.yourdomain.com
+  smtp_server_hostname: mail.yourdomain.com
+  spf_include: spf.mail.yourdomain.com
+  return_path: rp.mail.yourdomain.com
+  route_domain: routes.mail.yourdomain.com
+  track_domain: track.mail.yourdomain.com
+  dkim_identifier: postal
+  domain_verify_prefix: postal-verification
+  custom_return_path_prefix: psrp
+```
