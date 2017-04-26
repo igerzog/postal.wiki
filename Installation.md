@@ -8,6 +8,7 @@ The following prerequisites are required to run Postal. We recommend running Pos
 * MySQL or MariaDB database server
 * RabbitMQ server
 * Node.js (for javascript compilation)
+* Git (for accessing the repository)
 
 You will need a minimum two static IP addresses to configure the system. IPv6 is optional but highly recommended where possible. You will also need access to control the DNS for the domain that you wish to install Postal on.
 
