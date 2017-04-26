@@ -3,7 +3,6 @@ Postal is a complete and fully featured mail server for use by websites & web se
 * [Installing Prerequisites](https://github.com/atech/postal/wiki/Prerequisites) - how to install the Postal prerequisites on Ubuntu 16.04
 * [Installation Guide](https://github.com/atech/postal/wiki/Installation) - how to install Postal
 * [View some screenshots](https://github.com/atech/postal/wiki/Screenshots) - a quick tour of the web UI
-* [Process types](https://github.com/atech/postal/wiki/Processes) - details on the processes Postal runs
 * [FAQs](https://github.com/atech/postal/wiki/FAQs)
 
 ![Screenshots](https://share.adam.ac/17/k4lA5OuPlU.png)
