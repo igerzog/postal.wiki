@@ -78,6 +78,14 @@ Postal provides a single binary that allows you to interact with it from any dir
 sudo ln -s /opt/postal/app/bin/postal /usr/bin/postal
 ```
 
+## Install Ruby dependencies
+
+This will install all the required dependencies required to run the application.
+
+```
+postal bundle /opt/postal/app/vendor/bundle
+```
+
 ## Setting up configuration files
 
 Before you can do anything, you'll need to generate the default configuration. By default, configuration is kept outside of the repository file structure and is stored in `/opt/postal/config`. Generate the initial configuration with the following command:
@@ -116,10 +124,9 @@ Open up your new `postal.yml` configuration file from `/opt/postal/config`. Foll
 
 * `rails` - defines the environment and secret key used by the Rails application. The key was generated automatically for you so is unique to your installation.
 
-## Initialize dependencies, database & assets
+## Initialize database & assets
 
 ```
-postal bundle /opt/postal/app/vendor/bundle
 postal initialize
 ```
 
