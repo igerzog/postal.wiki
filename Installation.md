@@ -9,7 +9,7 @@ The following prerequisites are required to run Postal. We recommend running Pos
 * RabbitMQ server
 * Node.js (for javascript compilation)
 
-You will need a minimum two static IP addresses to configure the system. IPv6 is optional but highly recommended where possible. You will also need access to control the DNS for the domain that you wish to install AppMail on.
+You will need a minimum two static IP addresses to configure the system. IPv6 is optional but highly recommended where possible. You will also need access to control the DNS for the domain that you wish to install Postal on.
 
 ## Preparing the database
 
