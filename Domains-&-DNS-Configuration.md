@@ -59,7 +59,7 @@ We will assume that you want to set up everything on the `mail.yourdomain.com` d
 
 ----
 
-In your `postal.yml` you should have something like that looks like this:
+In your `postal.yml` you should have something like that looks like the below,. 
 
 ```yaml
 dns:
