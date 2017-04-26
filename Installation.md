@@ -142,7 +142,7 @@ postal register-lets-encrypt youremail@example.comn
 
 ## Starting the application
 
-To start the application, just run the following command. We recommend running this with the `-f` flag to begin so if any errors occur you can easily see what they are.
+To start the application, just run the following command. This will run postal in the foreground. This is only useful for testing and development. You'll run it in the background when you're sure everything is working.
 
 ```
 postal run
