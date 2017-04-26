@@ -171,7 +171,8 @@ Once installed, you can change the default site configuration to match something
 ```
 sudo cp /opt/postal/app/resource/nginx.cfg /etc/nginx/sites-available/default
 
-# You can create a self signed SSL certificate if you need to
+# You can create a self signed SSL certificate if you need to (otherwise put your own
+# key & cert in /etc/nginx/ssl/postal.crt and postal.key)
 openssl req -x509 -newkey rsa:4096 -keyout postal.key -out postal.crt -days 365 -nodes
 
 # Make the appropriate changes for your domain and SSL certificate and then restart
