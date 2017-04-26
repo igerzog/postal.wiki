@@ -128,6 +128,14 @@ postal run
 
 If everything looks OK, you can just CTRL+C this and continue. If there are any errors, you should investigate these before continuing.
 
+Now, you can run postal in the background on your server:
+
+```
+postal start
+```
+
+You can look at the status at any time using `postal status`.
+
 ## Configuring Nginx
 
 The Postal management interface and API should sit behind nginx. Install it and configure it as appropriate. 
@@ -144,3 +152,6 @@ sudo cp /opt/postal/app/resource/nginx.cfg /etc/nginx/sites-available/default
 sudo nano -w /etc/nginx/sites-available/default
 sudo /etc/init.d/nginx restart
 ```
+
+## Starting
+
