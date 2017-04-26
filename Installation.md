@@ -65,18 +65,18 @@ sudo -u postal git clone https://github.com/atech/postal /opt/postal/app
 
 The `master` branch (which is cloned by default) will contain the most stable version of the software. If you wish to work with a less stable branch, use the `devel` branch.
 
+Postal provides a single binary that allows you to interact with it from any directory on your server. To make this available everywhere, simply symlink it into the `/usr/bin/postal` directory.
+
+```
+sudo ln -s /opt/postal/app/bin/postal /usr/bin/postal
+```
+
 ## Setting up configuration files
 
-Before you can do anything, you'll need to generate the default configuration. By default, configuration is kept outside of the repository file structure and is stored in `/opt/postal/config`. Make sure this directory exists:
+Before you can do anything, you'll need to generate the default configuration. By default, configuration is kept outside of the repository file structure and is stored in `/opt/postal/config`. Generate the initial configuration with the following command:
 
 ```
-sudo -u postal mkdir /opt/postal/config
-```
-
-Once it exists, you can run the configuration generation script
-
-```
-sudo -u postal ruby /opt/postal/app/script/generate_initial_config.rb
+postal initialize-config
 ```
 
 This will create a number of files for your configuration, including various private keys & certificates as well as a default `postal.yml` configuration file.
@@ -112,23 +112,13 @@ Open up your new `postal.yml` configuration file from `/opt/postal/config`. Foll
 ## Installing dependencies
 
 ```
-cd /opt/postal/app
-sudo -u postal bundle install --deployment
+postal bundle /opt/postal/app/vendor/bundle
 ```
 
-## Compiling assets
+## Initialize the database & assets
 
 ```
-sudo -u postal bundle exec rake assets:precompile
-```
-
-## Populate the database
-
-You should now be good to populate your database schema.
-
-```
-cd /opt/postal/app
-sudo -u postal bundle exec rake db:schema:load db:seed
+postal initialize
 ```
 
 This should show you the database tables being created. 
@@ -138,10 +128,10 @@ This should show you the database tables being created.
 To start the application, just run the following command. We recommend running this with the `-f` flag to begin so if any errors occur you can easily see what they are.
 
 ```
-sudo -u postal LOG_TO_STDOUT=1 procodile start -f
+postal run
 ```
 
-You can now attempt to access to the application on port 5000. The default username & password is **admin@example.com** and the password is **llamafarm**.
+If everything looks OK, you can just CTRL+C this and continue. If there are any errors, you should investigate these before continuing.
 
 ## Configuring Nginx
 
