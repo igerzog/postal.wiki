@@ -136,7 +136,7 @@ The Postal management interface and API should sit behind nginx. Install it and 
 sudo apt install nginx
 ```
 
-Once installed, you can change the default site configuration to match something suitable. 
+Once installed, you can change the default site configuration to match something suitable. The repository contains an example config file that you can copy into place.
 
 ```
 sudo cp /opt/postal/app/resource/nginx.cfg /etc/nginx/sites-available/default
