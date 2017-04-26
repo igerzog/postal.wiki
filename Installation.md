@@ -109,19 +109,14 @@ Open up your new `postal.yml` configuration file from `/opt/postal/config`. Foll
 
 * `rails` - defines the environment and secret key used by the Rails application. The key was generated automatically for you so is unique to your installation.
 
-## Installing dependencies
+## Initialize dependencies, database & assets
 
 ```
 postal bundle /opt/postal/app/vendor/bundle
-```
-
-## Initialize the database & assets
-
-```
 postal initialize
 ```
 
-This should show you the database tables being created. 
+This will install dependencies, add the database schema and create your initial user (`admin@example.com` with password `password`)
 
 ## Starting the application
 
