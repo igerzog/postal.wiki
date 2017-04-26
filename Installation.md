@@ -108,6 +108,13 @@ Open up your new `postal.yml` configuration file from `/opt/postal/config`. Foll
 
 * `rails` - defines the environment and secret key used by the Rails application. The key was generated automatically for you so is unique to your installation.
 
+## Installing dependencies
+
+```
+cd /opt/postal/app
+sudo -u postal bundle install --deployment
+```
+
 ## Populate the database
 
 You should now be good to populate your database schema.
