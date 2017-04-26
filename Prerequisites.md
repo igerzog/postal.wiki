@@ -28,3 +28,15 @@ sudo add-apt-repository 'deb http://www.rabbitmq.com/debian/ testing main'
 sudo apt update
 sudo apt install rabbitmq-server
 ```
+
+## Install Node.js
+
+```
+sudo apt install nodejs
+```
+
+## Install Git
+
+```
+sudo apt install git
+```
