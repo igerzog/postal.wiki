@@ -36,3 +36,5 @@ iptables -I INPUT -p tcp -m tcp -d 192.128.1.4 --dport 5010 -j ACCEPT
 iptables -I INPUT -p tcp -m tcp -d 192.128.1.4 --dport 5011 -j ACCEPT
 ```
 
+These should be repeated with `ip6tables` for any IPv6 addresses that you have configured.
+
