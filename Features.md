@@ -9,6 +9,8 @@ This is a list of features (in no real particular order) of things that Postal c
 * Set up webhooks to receive live information about delivery information in realtime.
 * Built-in DNS checking & monitoring to ensure domains you send mail from are configured correctly for maximum deliverability.
 * Per server retention configuration to set how long messages should be kept in the database and the maximum size to keep on disk.
+* Complete logging so delivery issues can easily be identified.
+* Mail server wide search tools to find messages that need investigation.
 
 ## Outgoing e-mails
 
@@ -21,6 +23,7 @@ This is a list of features (in no real particular order) of things that Postal c
 * Configure per-server send limits to avoid abuse on mail servers.
 * Management of multiple pools of sending IP addresses. 
 * Configure different senders or recipients to have mail delivered from certain IP addresses.
+* Mail tagging so certain e-mails can be given a tag to allow them to be grouped when needed. For example, you may tag `receipts` or `password-reset` e-mails as such.
 
 ## Incoming e-mails
 
