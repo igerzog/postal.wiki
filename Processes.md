@@ -27,14 +27,12 @@ The `fast` and `smtp` processes need to be available on privileged ports. The ea
 Remember, the `fast` server must be set up on a different IP to that of everything else.
 
 ```text
-*nat
--I PREROUTING -d 192.128.1.3 -p tcp -m tcp --dport 25 -j REDIRECT --to-ports 2525
--I PREROUTING -d 192.128.1.4 -p tcp -m tcp --dport 80 -j REDIRECT --to-ports 5010
--I PREROUTING -d 192.128.1.4 -p tcp -m tcp --dport 443 -j REDIRECT --to-ports 5011
-COMMIT
-*filter
--I INPUT -p tcp -m tcp -d 192.128.1.3 --dport 2525 -j ACCEPT
--I INPUT -p tcp -m tcp -d 192.128.1.4 --dport 5010 -j ACCEPT
--I INPUT -p tcp -m tcp -d 192.128.1.4 --dport 5011 -j ACCEPT
-COMMIT
+iptables -t nat -I PREROUTING -d 192.128.1.3 -p tcp -m tcp --dport 25 -j REDIRECT --to-ports 2525
+iptables -t nat -I PREROUTING -d 192.128.1.4 -p tcp -m tcp --dport 80 -j REDIRECT --to-ports 5010
+iptables -t nat -I PREROUTING -d 192.128.1.4 -p tcp -m tcp --dport 443 -j REDIRECT --to-ports 5011
+
+iptables -I INPUT -p tcp -m tcp -d 192.128.1.3 --dport 2525 -j ACCEPT
+iptables -I INPUT -p tcp -m tcp -d 192.128.1.4 --dport 5010 -j ACCEPT
+iptables -I INPUT -p tcp -m tcp -d 192.128.1.4 --dport 5011 -j ACCEPT
 ```
+
