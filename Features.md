@@ -1,5 +1,7 @@
 This is a list of features (in no real particular order) of things that Postal can do.
 
+## General features
+
 * Support for multiple organizations with mail servers & users within.
 * Graphs and stats showing volume of incoming & outgoing mail.
 * Access to view historical messages.
@@ -8,7 +10,7 @@ This is a list of features (in no real particular order) of things that Postal c
 * Built-in DNS checking & monitoring to ensure domains you send mail from are configured correctly for maximum deliverability.
 * Per server retention configuration to set how long messages should be kept in the database and the maximum size to keep on disk.
 
-## Outgoing e-mails
+## Outgoing e-mails
 
 * Send messages to the SMTP server or using the HTTP API.
 * Manage multiple credentials per server.
