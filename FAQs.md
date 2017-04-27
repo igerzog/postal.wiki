@@ -6,6 +6,7 @@ That's really up to you. There are advantages and disadvantages of both solution
 
 ## E-Mails sent through Postal are going to spam.
 
-* Check you've configured your DNS correctly. To start you need reverse DNS for your IPs, you need to configure DKIM & SPF, you need to make sure your rDNS matches the HELO given to the mail server.
+* Check you've configured your DNS correctly. To start you need reverse DNS for your IPs, you need to configure DKIM & SPF, you need to make sure your rDNS matches the HELO given to the recipient's mail server.
 * Check that the IP address you're sending mail from isn't on any blacklists.
 * Check that your actual e-mail doesn't look like spam.
+* New IPs sending large volumes of e-mail will likely not deliver well initially.
