@@ -19,7 +19,7 @@ There is [documentation for installing the core prerequisites](https://github.co
 Postal has a single main MySQL database that contains all configuration and each mail server you create will have its own database that stores its messages and other mail-server specific content. No configuration is stored in the mail server databases.
 
 ```
-mysql -u root -p
+mysql -u root -p -h 127.0.0.1
 ```
 
 Begin by creating your main database. Run the commands below to create a new database. Replace `XXX` with a suitable password.
