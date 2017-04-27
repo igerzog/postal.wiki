@@ -1,6 +1,6 @@
 This is a list of features (in no real particular order) of things that Postal can do.
 
-## General features
+## General features
 
 * Support for multiple organizations with mail servers & users within.
 * Graphs and stats showing volume of incoming & outgoing mail.
