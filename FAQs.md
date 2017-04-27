@@ -12,3 +12,7 @@ That's really up to you. There are advantages and disadvantages of both solution
 * New IPs sending large volumes of e-mail will likely not deliver well initially.
 
 You can run your message through something like [Mail Tester](https://www.mail-tester.com) which will give you a good idea of the spammy-ness of your messages and ensure you have everything configured correctly.
+
+## Something doesn't work. Can you help?
+
+Probably but you need to help us help you. You'll find logs in `/opt/postal/app/log`. You should look at these and include as much information as possible from them which you think looks relevant to your issue. 
