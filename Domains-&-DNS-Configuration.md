@@ -34,7 +34,7 @@ We will assume that you want to set up everything on the `mail.yourdomain.com` d
 * **Return Path** - the return path domain is the default domain that is used as the `MAIL FROM` for all messages sent through a mail server. You should add DNS records as below.
 
   ```
-  rp.mail.yourdomain.com.      IN    MX    10 mx1.mail.yourdomain.com
+  rp.mail.yourdomain.com.      IN    MX    10 mx.mail.yourdomain.com
   rp.mail.yourdomain.com.      IN    TXT   "v=spf1 a mx include:spf.mail.yourdomain.com ~all"
   ```
 
@@ -47,7 +47,7 @@ We will assume that you want to set up everything on the `mail.yourdomain.com` d
 * **Route domain** - if you wish to receive incoming e-mail by sending messages directly to created routes in Postal, you'll need to configure a domain for this just to point to your MX servers.
 
   ```
-  routes.mail.yourdomain.com.   IN    MX    mx1.mail.yourdomain.com
+  routes.mail.yourdomain.com.   IN    MX    10 mx.mail.yourdomain.com
   ```
 
 * **Tracking domain** - to configure click & link tracking you'll need to configure a domain that will be used in rewritten links. This will point to the second IP address on your host. The second IP is used to distinguish traffic which is aimed at the management web server and that destined for the tracking web server.
