@@ -10,3 +10,5 @@ That's really up to you. There are advantages and disadvantages of both solution
 * Check that the IP address you're sending mail from isn't on any blacklists.
 * Check that your actual e-mail doesn't look like spam.
 * New IPs sending large volumes of e-mail will likely not deliver well initially.
+
+You can run your message through something like [Mail Tester](https://www.mail-tester.com) which will give you a good idea of the spammy-ness of your messages and ensure you have everything configured correctly.
