@@ -32,7 +32,7 @@ GRANT ALL ON `postal`.* TO `postal`@`127.0.0.1` IDENTIFIED BY "XXX";
 Postal will handle the creation of databases for your mail servers but you need to give it access to do this. Run the following to add a grant that permits a user to manage all databases that are prefixed with `postal-`.
 
 ```sql
-GRANT ALL PRIVILEGES ON `postal-%` . * to `postal`@`%`  IDENTIFIED BY "XXX";
+GRANT ALL PRIVILEGES ON `postal-%` . * to `postal`@`127.0.0.1`  IDENTIFIED BY "XXX";
 ```
 
 ## Setting up RabbitMQ
