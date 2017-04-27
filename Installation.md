@@ -67,7 +67,7 @@ sudo gem install procodile
 Now, we're ready to get the repository cloned onto your server. Run the clone command as your `postal` user and clone into the `/opt/postal/app` directory.
 
 ```
-sudo -u postal git clone https://github.com/atech/postal /opt/postal/app
+sudo -i -u postal git clone https://github.com/atech/postal /opt/postal/app
 ```
 
 The `master` branch (which is cloned by default) will contain the most stable version of the software. If you wish to work with a less stable branch, use the `devel` branch.
