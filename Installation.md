@@ -53,7 +53,7 @@ Postal should be executed as its own user on your server. Run the following comm
 sudo useradd -r -m -d /opt/postal -s /bin/bash postal
 ```
 
-## Installing Prerequisites
+## Installing system-wide gems
 
 To run Postal, you'll need to have `bundler` and `procodile` installed on your system. Install them both:
 
