@@ -24,7 +24,7 @@ You can find their log files in the `log` directory. You'll also find informatio
 
 The smtp processes need to be available on privileged ports. The easiest option is to use an iptables redirect to redirect the privileged port to the actual port the process is listening on. What follows is an example set of iptables rules which handle this.
 
-The first 2 rules redirect connections addressed to `192.128.1.3:25` and send them instead to `192.128.1.3:2525`. The final rule opens the firewall to allow packets into this port from outside.
+The first 2 rules redirect connections addressed to `192.128.1.3:25` and send them instead to `192.128.1.3:2525`. The final rule opens the firewall to allow packets into this port from outside. Be sure to replace `192.128.1.3` with the IP address that will accept incoming SMTP connections.
 
 ```text
 iptables -t nat -I PREROUTING -d 192.128.1.3 -p tcp -m tcp --dport 25 -j REDIRECT --to-ports 2525
