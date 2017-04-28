@@ -130,7 +130,7 @@ Open up your new `postal.yml` configuration file from `/opt/postal/config`. Foll
 postal initialize
 ```
 
-## Create your initial admin user
+## Create your initial admin user
 
 ```
 postal make-user
