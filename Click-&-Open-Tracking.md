@@ -8,7 +8,17 @@ Once enabled, Postal will automatically scan your outgoing messages and replace 
 
 To facilitate the logging & redirection, Postal runs a separate web server process that listens on ports 5010 (for HTTP) and 5011 (for HTTPS). This web server is designed to respond quickly to requests and is able to support TLS using Let's Encrypt automatically. Postal will handle the generation of certificates for any "tracking domains" that you add.
 
-To avoid conflict with your management interface, you will need another static IP address that has ports 80 and 443 available. 
+## Listening on privileged ports
+
+To avoid conflict with your management interface, you will need another static IP address that has ports 80 and 443 available. Use the following iptables rules to redirect the necessary ports and allow connections from outside. Be sure to replace `192.128.1.4` with the IP you intend to use for the `fast` web server.
+
+```text
+iptables -t nat -I PREROUTING -d 192.128.1.4 -p tcp -m tcp --dport 80 -j REDIRECT --to-ports 5010
+iptables -t nat -I PREROUTING -d 192.128.1.4 -p tcp -m tcp --dport 443 -j REDIRECT --to-ports 5011
+
+iptables -I INPUT -p tcp -m tcp -d 192.128.1.4 --dport 5010 -j ACCEPT
+iptables -I INPUT -p tcp -m tcp -d 192.128.1.4 --dport 5011 -j ACCEPT
+```
 
 ## Setup Let's Encrypt
 
