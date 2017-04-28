@@ -4,7 +4,7 @@ Postal supports tracking opens & clicks from e-mails. By default, however, this 
 
 Once enabled, Postal will automatically scan your outgoing messages and replace any links with a new link that goes via. your Postal web server. When the link is clicked, Postal will log the click and redirect to the user to the original URL automatically. The links that are included in the e-mail should be on the same domain as the sender and therefore you need to configure a subdomain like `click.yourdomain.com` and point it to your Postal server.
 
-## The "fast" web server
+## The tracking web server
 
 To facilitate the logging & redirection, Postal runs a separate web server process that listens on ports 5010 (for HTTP) and 5011 (for HTTPS). This web server is designed to respond quickly to requests and is able to support TLS using Let's Encrypt automatically. Postal will handle the generation of certificates for any "tracking domains" that you add.
 
