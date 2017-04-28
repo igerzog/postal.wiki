@@ -132,14 +132,6 @@ postal initialize
 
 This will install dependencies, add the database schema and create your initial user (`admin@example.com` with password `password`)
 
-## Setup Let's Encrypt
-
-Postal includes Let's Encrypt support for generating certificates automatically for tracking domains. You need to register your LE private key before you can use this. Do this by providing your e-mail address to the `register-lets-encrypt` method. By doing this you are agreeing to the Let's Encrypt terms.
-
-```
-postal register-lets-encrypt youremail@example.comn
-```
-
 ## Starting the application
 
 To start the application, just run the following command. This will run postal in the foreground. This is only useful for testing and development. You'll run it in the background when you're sure everything is working.
