@@ -130,7 +130,13 @@ Open up your new `postal.yml` configuration file from `/opt/postal/config`. Foll
 postal initialize
 ```
 
-This will install dependencies, add the database schema and create your initial user (`admin@example.com` with password `password`)
+## Create your initial admin user
+
+```
+postal make-user
+```
+
+This will guide you through setting up a new admin user for your installation. You'll be prompted for an e-mail address, name & password. You can then use these when you first login.
 
 ## Starting the application
 
@@ -186,7 +192,7 @@ Full information about this is on the [processes page](https://github.com/atech/
 
 ## Accessing the web interface
 
-You can now navigate to your domain and you should see the Postal web interface asking for a login. You can login using the default credentials (admin@example.com / password). You should change these from the **My Settings** page in the top right of the page.
+You can now navigate to your domain and you should see the Postal web interface asking for a login. You can login using the credentials you created earlier.
 
 You can start by creating your own organization & mail server and exploring the system.
 
