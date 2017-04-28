@@ -18,7 +18,7 @@ Postal includes Let's Encrypt support for generating certificates automatically 
 postal register-lets-encrypt youremail@example.comn
 ```
 
-## Enable the fast server
+## Enable the fast server
 
 You'll need to enable this by enabling the fast server in the configuration. You should add something like this to your `postal.yml` configuration file.
 
