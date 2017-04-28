@@ -4,15 +4,15 @@ Postal runs a number of processes. It is helpful to understand what these all do
 
 * `web` - this is a web server that is used for the management interface and the HTTP API. By default it listens on port 5000. It is best practice to put an nginx proxy in front of this which will listen on port 80 and 443 and handle SSL for yoiu.
 
-* `fast` - this is also a web server that works with open & click tracking. It's job is to serve redirects & tracking images and log whenever they are accessed. Unlike the `web` process, it handles SSL because Postal supports Let's Encrypt for mail server trackgin domains. It listens on port `5010` (HTTP) and `5011` (HTTPS). This will need its own IP address so it can be run alongside your `web` process. You can use an iptables rule to redirect ports `80/443` on your dedicated IP to the `5010/5011` ports. See [Click-&-Open-Tracking](https://github.com/atech/postal/wiki/Click-&-Open-Tracking) for more details.
+* `smtp` - this is the main SMTP server. By default it listens on port `2525`. Please see the instructions further down this page to redirect port `25` to this process.
 
 * `worker` - this is what does most of the work. The worker connects to a queue and pulls jobs from it to process. The primary job it performs is handling an new message from the queue. It does not listen on any ports and you can run as many workers as you wish (depending on mail volume).
 
 * `cron` - this automatically queues scheduled tasks for the worker. Only one of these should be running per installation. It does not listen on any ports.
 
-* `smtp` - this is the main SMTP server. By default it listens on port `2525`. As with the fast server, you can use an iptables redirect to allow this to be exposed on port 25. 
-
 * `requeuer` - this process handles the requeueing of messages that fail to be delivered immediately. Only one of these should be running per installation. It does not listen on any ports.
+
+* `fast` - this is also a web server and it handles requests related to click & open tracking. It's job is to serve redirects & tracking images and log whenever they are accessed. Unlike the `web` process, it handles SSL because Postal supports Let's Encrypt for mail server tracking domains. It listens on port `5010` (HTTP) and `5011` (HTTPS). This will need its own IP address so it can be run alongside your `web` process. You can use an iptables rule to redirect ports `80/443` on your dedicated IP to the `5010/5011` ports. See [Click-&-Open-Tracking](https://github.com/atech/postal/wiki/Click-&-Open-Tracking) for more details.
 
 ## Process management
 
