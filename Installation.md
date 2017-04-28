@@ -182,6 +182,8 @@ sudo nano -w /etc/nginx/sites-available/default
 sudo /etc/init.d/nginx restart
 ```
 
+This might be a good time to set up Let's Encrypt rather than using a self-signed certificate. [CertBot](https://certbot.eff.org/) is a good way to go about setting this up.
+
 ## Setting up other services
 
 There are two services within Postal that need to be available on privileged ports. The easiest way to achieve this is by using a redirect in iptables.
