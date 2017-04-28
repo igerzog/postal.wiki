@@ -10,8 +10,6 @@ To facilitate the logging & redirection, Postal runs a separate web server proce
 
 To avoid conflict with your management interface, you will need another static IP address that has ports 80 and 443 available. 
 
-## 
-
 ## Setup Let's Encrypt
 
 Postal includes Let's Encrypt support for generating certificates automatically for tracking domains. You need to register your LE private key before you can use this. Do this by providing your e-mail address to the `register-lets-encrypt` method. By doing this you are agreeing to the Let's Encrypt terms.
