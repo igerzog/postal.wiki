@@ -27,8 +27,8 @@ The smtp processes need to be available on privileged ports. The easiest option 
 The first 2 rules redirect connections addressed to `192.128.1.3:25` and send them instead to `192.128.1.3:2525`. The final rule opens the firewall to allow packets into this port from outside. Be sure to replace `192.128.1.3` with the IP address that will accept incoming SMTP connections.
 
 ```text
-iptables -t nat -I PREROUTING -d 192.128.1.3 -p tcp -m tcp --dport 25 -j REDIRECT --to-ports 2525
-iptables -t nat -I OUTPUT     -d 192.128.1.3 -p tcp -m tcp --dport 25 -j REDIRECT --to-ports 2525
+iptables -t nat -I PREROUTING -d 192.128.1.3 -p tcp -m tcp --dport 25 -j DNAT --to 192.128.1.3:2525
+iptables -t nat -I OUTPUT     -d 192.128.1.3 -p tcp -m tcp --dport 25 -j REDIRECT -to 192.128.1.3:2525
 iptables -I INPUT -p tcp -m tcp -d 192.128.1.3 --dport 2525 -j ACCEPT
 ```
 
