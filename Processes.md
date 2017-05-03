@@ -34,3 +34,5 @@ iptables -I INPUT -p tcp -m tcp -d 192.128.1.3 --dport 2525 -j ACCEPT
 
 These should be repeated with `ip6tables` for any IPv6 addresses that you have configured.
 
+Note: If you are using the `fast` server for open and click tracking, you will also need the iptables rules found on the [Click-&-Open-Tracking](https://github.com/atech/postal/wiki/Click-&-Open-Tracking) page.
+
