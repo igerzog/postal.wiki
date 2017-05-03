@@ -13,8 +13,8 @@ To facilitate the logging & redirection, Postal runs a separate web server proce
 To avoid conflict with your management interface, you will need another static IP address that has ports 80 and 443 available. Use the following iptables rules to redirect the necessary ports and allow connections from outside. Be sure to replace `192.128.1.4` with the IP you intend to use for the `fast` web server.
 
 ```text
-iptables -t nat -I PREROUTING -d 192.128.1.4 -p tcp -m tcp --dport 80 -j DNAT -to 192.128.1.4:5010
-iptables -t nat -I PREROUTING -d 192.128.1.4 -p tcp -m tcp --dport 443 -j DNAT -to 192.128.1.4:5011
+iptables -t nat -I PREROUTING -d 192.128.1.4 -p tcp -m tcp --dport 80 -j DNAT --to-destination 192.128.1.4:5010
+iptables -t nat -I PREROUTING -d 192.128.1.4 -p tcp -m tcp --dport 443 -j DNAT --to-destination 192.128.1.4:5011
 
 iptables -I INPUT -p tcp -m tcp -d 192.128.1.4 --dport 5010 -j ACCEPT
 iptables -I INPUT -p tcp -m tcp -d 192.128.1.4 --dport 5011 -j ACCEPT
