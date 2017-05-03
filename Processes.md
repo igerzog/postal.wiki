@@ -28,7 +28,7 @@ The first 2 rules redirect connections addressed to `192.128.1.3:25` and send th
 
 ```text
 iptables -t nat -I PREROUTING -d 192.128.1.3 -p tcp -m tcp --dport 25 -j DNAT --to-destination 192.128.1.3:2525
-iptables -t nat -I OUTPUT     -d 192.128.1.3 -p tcp -m tcp --dport 25 -j REDIRECT --to-destination 192.128.1.3:2525
+iptables -t nat -I OUTPUT     -d 192.128.1.3 -p tcp -m tcp --dport 25 -j DNAT --to-destination 192.128.1.3:2525
 iptables -I INPUT -p tcp -m tcp -d 192.128.1.3 --dport 2525 -j ACCEPT
 ```
 
