@@ -36,3 +36,24 @@ You'll need to enable this by enabling the fast server in the configuration. You
 fast_server:
   enabled: true
 ```
+
+## Once enabled...
+
+### Disable tracking on a per e-mail basis
+
+If you don't wish to track anything in an email you can add a header to your e-mails before sending it to us.
+
+```text
+X-AMP: skip
+```
+
+### Disabling tracking for certain link domains
+
+If there are certain domains you don't wish to track links, you can define these on the tracking domain settings page. For example, if you list `yourdomain.com` no links to this domain will be tracked.
+
+### Disabling tracking on a per link basis
+
+If you wish to disable tracking for a particular link, you can do so by inserting `+notrack` as shown below:
+
+* `https+notrack://atech.media`
+* `http+notrack://appmail.io/documentation`
