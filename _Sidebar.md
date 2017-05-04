@@ -18,7 +18,7 @@
 * [Spam & Virus Checking](https://github.com/atech/postal/wiki/Spam-&-Virus-Checking)
 * [Click & Open Tracking](https://github.com/atech/postal/wiki/Click-&-Open-Tracking)
 
-### Developer
+### Developer
 
 * [Webhook Events & Payloads](https://github.com/atech/postal/wiki/Webhook-Events-&-Payloads)
 * [Client Libraries](https://github.com/atech/postal/wiki/Client-Libraries)
