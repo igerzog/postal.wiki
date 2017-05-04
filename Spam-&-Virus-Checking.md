@@ -40,5 +40,5 @@ The spam system is based on a numeric scoring system and different scores are as
 You have 3 options which can be configured on a per route basis which defines how spam messages are treated:
 
 * **Mark** - messages will be sent through to your endpoint but there spam information will be made available to you.
-* **Quarantine** - the message will placed into your [hold queue](^/more-information/held-messages) and you'll need to release them if you wish them to be passed to your application. They will only remain here for 7 days,
+* **Quarantine** - the message will placed into your hold queue and you'll need to release them if you wish them to be passed to your application. They will only remain here for 7 days,
 * **Fail** - the message will be marked as failed and will simply disappear into your message history without any fuss.
