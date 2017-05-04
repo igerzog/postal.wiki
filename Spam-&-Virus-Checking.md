@@ -32,3 +32,17 @@ spamd:
 ```
 postal restart
 ```
+
+### Classifying Spam
+
+The spam system is based on a numeric scoring system and different scores are assigned to different issues which may appear in a message. You can configure different thresholds which define at which point a message is treated as spam. We recommend starting at about 5 and updating this once you've seen how your incoming messages are classified. 
+
+You have 3 options which can be configured on a per route basis which defines how spam messages are treated:
+
+* **Mark** - messages will be sent through to your endpoint but there spam information will be made available to you.
+* **Quarantine** - the message will placed into your [hold queue](^/more-information/held-messages) and you'll need to release them if you wish them to be passed to your application. They will only remain here for 7 days,
+* **Fail** - the message will be marked as failed and will simply disappear into your message history without any fuss.
+
+In addition to spam checking, we scan messages for viruses and other threats. At present, messages which are detected as being a threat are still passed to your service however they will be marked as such so you can make a decision what you wish to do with it.
+
+![Image*center](https://share.adam.ac/16/gSP5oVr3.png)
