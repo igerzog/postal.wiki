@@ -23,3 +23,4 @@
 * [Webhook Events & Payloads](https://github.com/atech/postal/wiki/Webhook-Events-&-Payloads)
 * [Client Libraries](https://github.com/atech/postal/wiki/Client-Libraries)
 * [HTTP Payloads](https://github.com/atech/postal/wiki/HTTP-Payloads)
+* [Using the API](https://github.com/atech/postal/wiki/Using-the-API)
