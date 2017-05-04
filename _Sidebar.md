@@ -24,3 +24,8 @@
 * [Client Libraries](https://github.com/atech/postal/wiki/Client-Libraries)
 * [HTTP Payloads](https://github.com/atech/postal/wiki/HTTP-Payloads)
 * [Using the API](https://github.com/atech/postal/wiki/Using-the-API)
+
+### Other Notes
+
+* [Auto responders & bounces](https://github.com/atech/postal/wiki/Auto-Responders-&-Bounces)
+* [Wildcards & Address Tags]()
