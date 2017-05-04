@@ -41,7 +41,7 @@ fast_server:
 
 ### Disable tracking on a per e-mail basis
 
-If you don't wish to track anything in an email you can add a header to your e-mails before sending it to us.
+If you don't wish to track anything in an email you can add a header to your e-mails before sending it.
 
 ```text
 X-AMP: skip
