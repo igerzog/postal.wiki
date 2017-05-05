@@ -1,5 +1,7 @@
 Postal is a semi-complex beast but getting it up and running shouldn't take too long. You should set aside 30 minutes to get things up and running fully.
 
+If you're not too interested in the specific of the installation, you can use the [quick install guide](https://github.com/atech/postal/wiki/Quick-Install) which will install a basic copy of Postal on a clean Ubuntu 16.04 server.
+
 ## Planning & Prerequisites 
 
 The following prerequisites are required to run Postal. We recommend running Postal on an Ubuntu 16.04 server with at least 8GB of memory and enough disk space to store your repositories.
