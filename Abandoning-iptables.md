@@ -14,7 +14,7 @@ Finally, apologies for the steps involved here. We feel the new approach is far 
 
 If you would prefer to keep the current iptables setup, you can configure your SMTP server to listen on port 2525 (rather than 25) and your fast server to listen on 5010 and 5011.
 
-```
+```yaml
 fast_server:
   port: 5010
   ssl_port: 5011
