@@ -12,6 +12,7 @@
 * [Upgrading](https://github.com/atech/postal/wiki/Upgrading)
 * [Domains & DNS Configuration](https://github.com/atech/postal/wiki/Domains-&-DNS-Configuration)
 * [Processes](https://github.com/atech/postal/wiki/Processes)
+* [Quick Install](https://github.com/atech/postal/wiki/Quick-Install)
 
 ### Features
 
