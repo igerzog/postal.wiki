@@ -1,4 +1,4 @@
-To get up and running quickly, you can follow these steps.
+To get up and running quickly, you can follow these steps. You'll have a basic Postal installation ready to go in in less than 10 minutes.
 
 1. Provision a new server running Ubuntu 16.04 LTS. This can be from any provider. We use [Digital Ocean](https://m.do.co/c/17696597a9ed) for testing.
 
@@ -15,3 +15,17 @@ postal make-user
 ```
 
 4. Access your Postal installation in a web browser. You'll start with an SSL warning because the certificate isn't valid but you can fix that later.
+
+## Next steps
+
+Now your installation is active, there are a few things you can look at doing next.
+
+1. Change your MySQL & RabbitMQ passwords. By default they are set to `p0stalpassw0rd` and the MySQL root password is blank.
+
+2. Replace the self signed certificates in `/etc/nginx/ssl/postal.cert` with something proper. You can use something like CertBot to get you one for free through Let's Encrypt.
+
+3. Set up your DNS appropriately, [see the guide](https://github.com/atech/postal/wiki/Domains-&-DNS-Configuration) for full details.
+
+4. Configure spam & virus checking, [see the guide](https://github.com/atech/postal/wiki/Spam-&-Virus-Checking) for full details
+
+5. Configure click/open tracking, [see the guide](https://github.com/atech/postal/wiki/Click-&-Open-Tracking) for full details.
