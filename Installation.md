@@ -106,25 +106,7 @@ This will create a number of files for your configuration, including various pri
 
 ## Configuring
 
-Open up your new `postal.yml` configuration file from `/opt/postal/config`. Follow the list below to ensure you add all the appropriate information.
-
-* `web.host` - enter the web hostname that users should access in order to access the AppMail management interface & API.
-
-* `web.protocol` - enter the protocol that users should use. We highly recommend HTTPS. instructions are provided about how to set up nginx as a frontend proxy.
-
-* You can leave things like `web_server` and `fast_server` as normal. These configure the ports that these services list one. 
-
-* `main_db` should be populated with the credentials and database name for your main database that you created earlier.
-
-* `message_db` should be populated with the credentials and prefix as configured above.
-
-* `rabbitmq` should be populated with the connection details for your RabbitMQ server
-
-* `dns` should be populated as appropriate based on [these instructions](/atech/postal/wiki/Domains-&-DNS-Configuration).
-
-* The `smtp` section is an odd one. Postal needs to be able to send messages itself. For now, you can leave this as it is configured but no internal messages will be sent. Once you have your Postal installation up and running you can come back to this and add details so it can send messages through itself.
-
-* `espect` defines the servers that should be used for checking messages for spam & viruses. Further information about this can be found here.
+Open up your new `postal.yml` configuration file from `/opt/postal/config`. Follow the comments in the example file and update items as appropriate based on your installation.
 
 ## Initialize database & assets
 
