@@ -53,6 +53,12 @@ Postal should be executed as its own user on your server. Run the following comm
 sudo useradd -r -m -d /opt/postal -s /bin/bash postal
 ```
 
+Postal needs to be able to listen on privileged ports (for example 80, 443 and 25). To enable this, we will allow `ruby` to listen on these ports. On a shared server this would be a security risk however on a server dedicated to Postal, this shouldn't cause any issues.
+
+```
+sudo setcap 'cap_net_bind_service=+ep' /usr/bin/ruby2.3
+```
+
 ## Installing system-wide gems
 
 To run Postal, you'll need to have `bundler` and `procodile` installed on your system. Install them both:
