@@ -9,3 +9,5 @@ When we launched Postal we made a decision to use `iptables` to allow your servi
   ```
 
 3. If you're using the fast server, you need to tell it which IP to listen on. Add a `bind_address` to the `fast_server` section of your `postal.yml` configuration file. You may also need to update your nginx configuration to ensure that it hasn't bound itself to all IP addresses.
+
+Finally, apologies for the steps involved here. We feel the new approach is far easier to get started with and far less complex to maintain going forward.
