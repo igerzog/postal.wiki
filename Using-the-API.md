@@ -1,5 +1,7 @@
 The HTTP API allows you to send messages to us using JSON over HTTP. You can either talk to the API using your current HTTP library or you can use one of the pre-built libraries.
 
+[Full API documentation](https://atech.github.io/postal-api)
+
 # General API Instructions
 
 * You should sent POST requests to the URLs shown below.
