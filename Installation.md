@@ -188,14 +188,6 @@ sudo /etc/init.d/nginx restart
 
 This might be a good time to set up Let's Encrypt rather than using a self-signed certificate. [CertBot](https://certbot.eff.org/) is a good way to go about setting this up.
 
-## Setting up other services
-
-There are two services within Postal that need to be available on privileged ports. The easiest way to achieve this is by using a redirect in iptables.
-
-You need to make sure that port 25 is forwarded to 2525 (for SMTP) and ports 80 and 443 are forwarded to 5010 and 5011 respectively (for the "fast" server).
-
-Full information about this is on the [processes page](https://github.com/atech/postal/wiki/Processes).
-
 ## Accessing the web interface
 
 You can now navigate to your domain and you should see the Postal web interface asking for a login. You can login using the credentials you created earlier.
