@@ -28,7 +28,7 @@ fast_server:
   bind_address: 192.168.0.4
 ```
 
-You will need to make sure that your `nginx` server isn't already listening on this IP address.
+You will need to make sure that your `nginx` server isn't already listening on this IP address. This can be configured in `/etc/nginx/sites-enabled/default`. You should update the `listen` lines as appropriate.
 
 ## Once enabled...
 
