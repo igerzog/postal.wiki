@@ -6,8 +6,6 @@ If you're not too interested in the specific of the installation, you can use th
 
 The following prerequisites are required to run Postal. We recommend running Postal on an Ubuntu 16.04 server with at least 8GB of memory and enough disk space to store your repositories.
 
-**It is highly recommended/required that you install Postal on a clean server. This guide assumes that the server does not have any other services running on it.**
-
 * Ruby 2.3 or higher
 * MySQL or MariaDB database server
 * RabbitMQ server
