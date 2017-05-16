@@ -13,6 +13,7 @@
 * [Domains & DNS Configuration](https://github.com/atech/postal/wiki/Domains-&-DNS-Configuration)
 * [Processes](https://github.com/atech/postal/wiki/Processes)
 * [Quick Install](https://github.com/atech/postal/wiki/Quick-Install)
+* [Starting on boot](https://github.com/atech/postal/wiki/Starting-on-boot)
 
 ### Features
 
