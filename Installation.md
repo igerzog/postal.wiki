@@ -185,3 +185,7 @@ Once you have added the configuration for this, you can test the configuration u
 ```
 postal test-app-smtp youraddress@domain.com
 ```
+
+## Starting on boot
+
+Follow [these instructions](https://github.com/atech/postal/wiki/Starting-on-boot) to configure Postal to start on boot.
