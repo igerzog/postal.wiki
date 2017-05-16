@@ -1,4 +1,4 @@
-## `/etc/rc.local`
+## /etc/rc.local
 
 The most simple way to get Postal to start on boot is to add the following to your `/etc/rc.local` file.
 
