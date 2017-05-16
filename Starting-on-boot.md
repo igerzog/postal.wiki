@@ -1,3 +1,15 @@
+## `/etc/rc.local`
+
+The most simple way to get Postal to start on boot is to add the following to your `/etc/rc.local` file.
+
+```bash
+sudo -u postal postal start
+```
+
+This will start Postal on boot and you can continue to use the `start/stop/restart` commands provided by the `postal` command.
+
+## systemd
+
 If you'd like to configure Postal to be monitored using systemd, you can use this example file. You may need to make adjustments depending on the names of your other services but if you have followed our installation guides this will work.
 
 ```
@@ -18,8 +30,6 @@ Type=forking
 WantedBy=mysqld.service rabbitmq-server.service
 ```
 
-## Using systemd
-
 1. Start by stopping your existing Postal installation using `postal stop`.
 2. Copy the above file into `/etc/systemd/system/postal.conf`
 3. Enable it with `systemctl enable postal`
@@ -29,3 +39,4 @@ Once you have started systemd, you should no longer manage the Postal process us
 
 You can continue to use `postal restart` when needed however `auto-upgrade` should be avoided because it uses the built-in start/stop commands.
 
+Once enabled, Postal should start when your system boots.
