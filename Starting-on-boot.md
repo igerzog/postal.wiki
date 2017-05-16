@@ -1,6 +1,6 @@
 ## /etc/rc.local
 
-The most simple way to get Postal to start on boot is to add the following to your `/etc/rc.local` file.
+The most simple way to get Postal to start on boot is to add the following to your `/etc/rc.local` file. Make sure you insert it before any `exit` lines.
 
 ```bash
 sudo -u postal postal start
