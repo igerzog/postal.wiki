@@ -31,3 +31,5 @@ Now your installation is active, there are a few things you can look at doing ne
 4. Configure spam & virus checking, [see the guide](https://github.com/atech/postal/wiki/Spam-&-Virus-Checking) for full details
 
 5. Configure click/open tracking, [see the guide](https://github.com/atech/postal/wiki/Click-&-Open-Tracking) for full details.
+
+6. Configure Postal to [start on boot](https://github.com/atech/postal/wiki/Starting-on-boot)
