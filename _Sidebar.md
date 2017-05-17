@@ -19,6 +19,7 @@
 
 * [Spam & Virus Checking](https://github.com/atech/postal/wiki/Spam-&-Virus-Checking)
 * [Click & Open Tracking](https://github.com/atech/postal/wiki/Click-&-Open-Tracking)
+* [IP Pools](https://github.com/atech/postal/wiki/Configuring-IP-Pools)
 
 ### Developer
 
