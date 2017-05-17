@@ -15,7 +15,7 @@ sudo apt install spamassassin
 Once you have installed this, you will need to open up `/etc/default/spamassassin` and change `ENABLED` to `1` and  `CRON` to `1`. Then you should restart SpamAssassin.
 
 ```
-sudo /etc/init.d/spamassassin restart
+sudo systemctl restart spamassassin
 ```
 
 ### Enabling in Postal
