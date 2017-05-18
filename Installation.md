@@ -12,7 +12,7 @@ The following prerequisites are required to run Postal. We recommend running Pos
 * MySQL or MariaDB database server
 * RabbitMQ server
 * Node.js (for javascript compilation)
-* Git (for accessing the repository)
+* Git (for accessing some dependencies)
 
 You will need a minimum two static IP addresses to configure the system. IPv6 is optional but highly recommended where possible. You will also need access to control the DNS for the domain that you wish to install Postal on.
 
@@ -77,7 +77,8 @@ sudo gem install procodile
 Now, we're ready to get the repository cloned onto your server. Run the clone command as your `postal` user and clone into the `/opt/postal/app` directory.
 
 ```
-sudo -i -u postal git clone https://github.com/atech/postal /opt/postal/app
+sudo -i -u postal mkdir -p /opt/postal/app
+wget https://postal.atech.media/packages/stable/latest.tgz -O - | sudo -u postal tar zxpv -C /opt/postal/app
 ```
 
 The `master` branch (which is cloned by default) will contain the most stable version of the software. If you wish to work with a less stable branch, use the `devel` branch.
@@ -93,7 +94,7 @@ sudo ln -s /opt/postal/app/bin/postal /usr/bin/postal
 This will install all the required dependencies required to run the application.
 
 ```
-postal bundle /opt/postal/app/vendor/bundle
+postal bundle /opt/postal/vendor/bundle
 ```
 
 ## Setting up configuration files
