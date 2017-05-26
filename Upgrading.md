@@ -8,9 +8,9 @@ There is an automatic upgrade script that will stop postal, get the latest copy 
 postal auto-upgrade
 ```
 
-## Manual upgrade
+## Manual upgrade from repository
 
-With a manual upgrade you can achieve a zero downtime upgrade. 
+If you have installed Postal from a repository, you can upgrade it with this. With a manual upgrade you can achieve a zero downtime upgrade. 
 
 ```
 cd /opt/postal/app
