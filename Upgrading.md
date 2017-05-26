@@ -30,7 +30,7 @@ postal restart
 
 If you have installed Postal from a repository, you can upgrade it with this. With a manual upgrade you can achieve a zero downtime upgrade. 
 
-```
+```bash
 # Update to the latest version of the repository
 cd /opt/postal/app
 sudo -u postal git pull
