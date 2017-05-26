@@ -13,7 +13,7 @@ That's really up to you. There are advantages and disadvantages of both solution
 
 You can run your message through something like [Mail Tester](https://www.mail-tester.com) which will give you a good idea of the spammy-ness of your messages and ensure you have everything configured correctly.
 
-## Can you add this mailing list feature?
+## Can you add [mailing list feature]?
 
 No. Postal is a mail transport agent and not a mailing list manager. We don't want to add features that a better suited in another application, for example, address books or handling the un-subscription of people from a database.
 
