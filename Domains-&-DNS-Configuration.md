@@ -18,13 +18,6 @@ We will assume that you want to set up everything on the `mail.yourdomain.com` d
   mail.yourdomain.com.         IN    AAAA 2a00:1234:abcd:1::3
   ```
 
-* **MX Records** - these are the MX records that domains should use be configured to use if Postal should be handling incoming mail. You should set up two A/AAAA records which point to your mail server. For example, `mx1.mail.yourdomain.com` and `mx2.mail.yourdomain.com`. The names you choose should be entered as `mx_records` in the config file.
-
-  ```
-  mx.mail.yourdomain.com.      IN    A     192.168.1.3
-  mx.mail.yourdomain.com.      IN    AAAA  2a00:1234:abcd:1::3
-  ```
-
 * **SPF Record** - you can configure a global SPF record for your mail server which means domains don't need to each individually reference your server IPs. This allows you to make changes in the future.
 
   ```
