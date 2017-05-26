@@ -12,7 +12,7 @@ postal auto-upgrade
 
 If you have installed Postal from a package (default behaviour), you can upgrade like this:
 
-```
+```bash
 # Backup the old application
 sudo -u postal rm -Rf /opt/postal/app.backup
 sudo -u postal cp -R /opt/postal/app /opt/postal/app.backup
