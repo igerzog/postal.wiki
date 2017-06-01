@@ -2,10 +2,16 @@ Once you have installed Postal, you can upgrade it by simply pulling the latest 
 
 ## Automatic upgrade
 
-There is an automatic upgrade script that will stop postal, get the latest copy from the repository, upgrade the database and start it again. 
+You can use the automatic upgrade script to attempt to upgrade your installation automatically. This will obtain a new copy of the application and then restart Postal.
 
 ```
+# Upgrade using the stable channel
 postal auto-upgrade
+# Upgrade using the beta channel
+postal auto-upgrade --channel beta
+# Upgrade using the stable channel but stop postal before the upgrade
+# and start it again afterwards rather than simply restarting.
+postal auto-upgrade --safe
 ```
 
 ## Manual upgrade from packages
