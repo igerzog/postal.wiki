@@ -7,8 +7,10 @@ You can use the automatic upgrade script to attempt to upgrade your installation
 ```bash
 # Upgrade using the stable channel
 postal auto-upgrade
+
 # Upgrade using the beta channel
 postal auto-upgrade --channel beta
+
 # Upgrade using the stable channel but stop postal before the upgrade
 # and start it again afterwards rather than simply restarting.
 postal auto-upgrade --safe
