@@ -1,4 +1,10 @@
-If you have deployed Postal from the git repository, you can switch to using packages. Packages are more tested and less likely to have issues.
+We recently started publishing packages for Postal. This means that you don't need to pull data from the repository directly and should always be using a tested version of Postal. All new installations will have been using packages already. 
+
+If you have deployed Postal from the git repository, you can switch to using packages quite easily - this is highly recommended. 
+
+Once you have upgraded to using packages, the `auto-upgrade` command will simply pull the latest package rather than the latest commit.
+
+**Running Postal in production directly from the repository is not officially supported.**
 
 Begin by stopping Postal
 
