@@ -6,7 +6,7 @@ Once you have upgraded to using packages, the `auto-upgrade` command will simply
 
 **Running Postal in production directly from the repository is not officially supported.**
 
-## Switching Instructions
+## How to switch to packages
 
 Begin by stopping Postal
 
