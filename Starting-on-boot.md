@@ -31,7 +31,7 @@ WantedBy=mysqld.service rabbitmq-server.service
 ```
 
 1. Start by stopping your existing Postal installation using `postal stop`.
-2. Copy the above file into `/etc/systemd/system/postal.conf`
+2. Copy the above file into `/etc/systemd/system/postal.service`
 3. Enable it with `systemctl enable postal`
 4. Start it with `systemctl start postal`
 
