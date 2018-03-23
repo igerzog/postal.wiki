@@ -27,7 +27,7 @@ sudo -u postal cp -R /opt/postal/app /opt/postal/app.backup
 # Get the new application package and extract 
 wget https://postal.atech.media/packages/stable/latest.tgz -O - | sudo -u postal tar zxpv -C /opt/postal/app
 # Install new dependencies
-postal bundle /opt/postal/app/vendor/bundle
+postal bundle /opt/postal/vendor/bundle
 # Upgrade database
 postal upgrade
 # Restart postal
@@ -43,7 +43,7 @@ If you have installed Postal from a repository, you can upgrade it with this. Wi
 cd /opt/postal/app
 sudo -u postal git pull
 # Install new dependencies
-postal bundle /opt/postal/app/vendor/bundle
+postal bundle /opt/postal/vendor/bundle
 # Upgrade database
 postal upgrade
 # Restart postal
