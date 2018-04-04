@@ -8,7 +8,7 @@ Each endpoint has an HTTP URL (we highly recommend https) as well as a set of ru
 
 Your server should accept our incoming message and reply within 5 seconds. It it takes longer than this, we will assume it has failed and the message will be retried. Your server should send a `200 OK` status to signal to us that you've received the message.
 
-Messages will be tried up to 18 times with an exponential back-off until a successful response is seen except in the case of `4xx` statuses which will fail immediately.
+Messages will be tried up to 18 times with an exponential back-off until a successful response is seen except in the case of `5xx` statuses which will fail immediately.
 
 When a message permanently fails to be delivered to your endpoint (i.e. the server returned a 4xx status code or it wasn't accepted after 18 attempts), the recipient will be sent a bounce message.
 
