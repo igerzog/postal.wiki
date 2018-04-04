@@ -10,7 +10,7 @@ Your server should accept our incoming message and reply within 5 seconds. It it
 
 Messages will be tried up to 18 times with an exponential back-off until a successful response is seen except in the case of `5xx` statuses which will fail immediately.
 
-When a message permanently fails to be delivered to your endpoint (i.e. the server returned a 4xx status code or it wasn't accepted after 18 attempts), the recipient will be sent a bounce message.
+When a message permanently fails to be delivered to your endpoint (i.e. the server returned a 5xx status code or it wasn't accepted after 18 attempts), the recipient will be sent a bounce message.
 
 ![Image*center](https://share.adam.ac/16/RsVUCVOh.png)
 
