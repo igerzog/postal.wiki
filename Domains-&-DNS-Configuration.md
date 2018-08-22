@@ -29,7 +29,7 @@ We will assume that you want to set up everything on the `mail.yourdomain.com` d
   ```
   rp.mail.yourdomain.com.      IN    A     192.168.1.3
   rp.mail.yourdomain.com.      IN    AAAA  2a00:1234:abcd:1::3
-  rp.mail.yourdomain.com.      IN    MX    10 mx.mail.yourdomain.com
+  rp.mail.yourdomain.com.      IN    MX    10 mail.yourdomain.com
   rp.mail.yourdomain.com.      IN    TXT   "v=spf1 a mx include:spf.mail.yourdomain.com ~all"
   ```
 
