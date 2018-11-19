@@ -2,7 +2,7 @@ Postal supports tracking opens & clicks from e-mails. By default, however, this 
 
 ## How it works
 
-Once enabled, Postal will automatically scan your outgoing messages and replace any links with a new link that goes via. your Postal web server. When the link is clicked, Postal will log the click and redirect to the user to the original URL automatically. The links that are included in the e-mail should be on the same domain as the sender and therefore you need to configure a subdomain like `click.yourdomain.com` and point it to your Postal server.
+Once enabled, Postal will automatically scan your outgoing messages and replace any links with a new link that goes via your Postal web server. When the link is clicked, Postal will log the click and redirect to the user to the original URL automatically. The links that are included in the e-mail should be on the same domain as the sender and therefore you need to configure a subdomain like `click.yourdomain.com` and point it to your Postal server.
 
 ## The tracking web server
 
