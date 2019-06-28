@@ -41,6 +41,7 @@ When you chose to receive the message as a hash, you'll receive a payload with t
   "references":null,
   "plain_body":"Hello there!",
   "html_body":"<p>Hello there!</p>",
+  "auto_submitted":"auto-reply",
   "attachment_quantity":1,
   "attachments":[
     {
